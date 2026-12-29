@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpine Studios, makers of Nut Case</title>
+<meta name="description" content="Alpine Studios makes Nut Case, a game about one squirrel and one very big nut. Download the free Alpine Launcher for Windows and play the demo.">
+<meta property="og:title" content="Nut Case, by Alpine Studios">
+<meta property="og:description" content="One squirrel. One very big nut. Zero chill. Play the free demo.">
+<meta property="og:image" content="https://ducckyyt-sudo.github.io/alpine-studios/img/trailer.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c62c4">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="nutcase.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:NutCase;src:url(nutcase.ttf);font-display:swap}
+:root{--sky:#1c62c4;--snow:#f5faff;--plum:#3a0a4a;--ink:#2a1038;--gold:#ffc043;--ridge:#6a5bb8;
+  --wide:min(1120px,100% - 48px);--body:ui-rounded,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--snow);color:var(--ink);font:18px/1.6 var(--body)}
+img,video,svg{display:block;max-width:100%}
+h2{font:400 clamp(30px,4.4vw,50px)/1.08 NutCase,var(--body);margin:0 0 18px;text-wrap:balance}
+p{margin:0 0 16px;max-width:60ch}
+.in{width:var(--wide);margin:0 auto}
+:focus-visible{outline:4px solid var(--gold);outline-offset:4px;border-radius:6px}
+
+/* sky: flat steps instead of a smooth fade, like the stepped edges of the logo */
+.sky{position:relative;color:#fff;background:linear-gradient(#1c62c4 0 22%,#2169ca 22% 43%,#2770d0 43% 63%,#2f79d6 63% 82%,#5ca6ef 82%) top/100% calc(100% - 20px) no-repeat;padding:clamp(28px,5vw,64px) 0 0}
+.top{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,6vw,88px);align-items:center;position:relative;z-index:1}
+.top h1{margin:0}
+.top h1 img{width:100%;max-width:540px;height:auto}
+.top p{font-size:clamp(19px,2vw,23px);line-height:1.45;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;min-height:60px;padding:14px 30px;background:var(--gold);color:var(--ink);font:400 19px/1.1 NutCase,var(--body);text-decoration:none;box-shadow:0 6px 0 #c9801a;border-radius:14px;transition:transform .08s,box-shadow .08s}
+.btn:hover{background:#ffce6b}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #c9801a}
+.small{font-size:15.5px;line-height:1.5}
+.top .small{font-size:15.5px;margin:18px 0 0}
+.peaks{width:100%;height:auto;aspect-ratio:4;min-height:130px;margin:0 0 -2px}
+
+/* the trailer stands on the snow line */
+.film{position:relative;z-index:2;width:min(980px,100% - 48px);margin:min(-60px,-17vw) auto 0;aspect-ratio:16/9;background:#000;border-radius:22px;overflow:hidden;box-shadow:0 0 0 8px var(--plum)}
+.film a{display:block;height:100%}
+.film img,.film video{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:48%;width:clamp(72px,11vw,124px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:#fff;border:clamp(6px,.8vw,9px) solid var(--plum);display:grid;place-items:center;transition:scale .15s}
+.play svg{width:42%;margin-left:9%}
+.film a:hover .play{scale:1.08}
+.film a:hover .play path{fill:#e0202b}
+.film a:focus-visible{outline-offset:-10px;border-radius:22px}
+
+.game{padding:clamp(56px,8vw,104px) 0}
+.game .words{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,6vw,80px);align-items:center}
+.game .words img{width:100%;max-width:440px;height:auto}
+.lead{font-size:clamp(20px,2.2vw,25px);line-height:1.4;font-weight:600}
+.shots{display:grid;grid-template-columns:1.9fr 1fr;grid-template-rows:1fr 1fr;gap:14px;margin-top:clamp(32px,5vw,56px)}
+.shots figure{margin:0;position:relative;overflow:hidden;border-radius:14px}
+.shots figure:first-child{grid-row:span 2}
+.shots img{width:100%;height:100%;object-fit:cover}
+
+.get{background:var(--plum);color:#fff;position:relative}
+.edge{width:100%;height:clamp(40px,6vw,90px);background:var(--snow)}
+.get .in{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(56px,8vw,104px)}
+.get .shot{border-radius:14px;width:100%;height:auto;box-shadow:0 0 0 1px #ffffff40}
+.get .small{margin:20px 0 0;color:#e9dcf2}
+footer{background:var(--plum);color:#e9dcf2;padding:0 0 44px}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-top:1px solid #ffffff30;padding-top:28px}
+footer p{margin:0}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  .top,.game .words,.get .in{grid-template-columns:1fr}
+  .top h1 img{max-width:340px}
+  .shots{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .shots figure:first-child{grid-column:span 2;grid-row:auto}
+  .btn{width:100%;justify-content:center}
+  .film{border-radius:14px;box-shadow:0 0 0 5px var(--plum)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="sky">
+  <div class="in top">
+    <h1><img src="img/alpine.png" width="1170" height="540" alt="Alpine Studios"></h1>
+    <div>
+      <p>We make games about small animals with big problems. The first one is Nut Case, and you can play the demo for free.</p>
+      <a class="btn" href="AlpineLauncher.exe" download>Download Alpine Launcher</a>
+      <p class="small">For Windows 10 and 11. Nut Case installs from inside the launcher.</p>
+    </div>
+  </div>
+  <svg class="peaks" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" shape-rendering="crispEdges" aria-hidden="true"><path fill="#6a5bb8" d="M0 250H10V240H20V230H30H40V220H50V210H60V200H70H80V190H90V180H100V170H110H120V160H130V150H140V160H150H160V170H170V180H180H190V190H200V200H210H220V210H230V220H240V210H250V200H260V190H270V180H280H290V170H300V160H310V150H320V140H330H340V130H350V120H360V110H370V100H380H390V90H400V80H410V90H420V100H430V110H440V120H450V130H460V140H470H480V150H490V160H500V170H510V180H520V190H530V180H540H550H560V170H570V160H580H590H600V150H610V140H620H630V150H640H650V160H660V170H670H680V180H690V190H700H710V200H720V210H730H740V220H750V230H760V240H770V230H780V220H790V210H800V200H810V190H820H830V180H840V170H850V160H860V150H870V140H880H890V130H900V120H910V110H920V100H930H940H950V110H960V120H970V130H980H990V140H1000V150H1010V160H1020H1030V170H1040V180H1050V170H1060V160H1070V150H1080V140H1090V130H1100V120H1110V110H1120V100H1130V90H1140V80H1150V70H1160V60H1170V50H1180V40H1190V30H1200V20H1210V30H1220V40H1230V50H1240V60H1250V70H1260V80H1270V90H1280V100H1290V110H1300V120H1310V130H1320V140H1330V150H1340V160H1350V170H1360V160H1370H1380V150H1390H1400V140H1410H1420V130H1430H1440V120H1450V130H1460V140H1470H1480V150H1490V160H1500H1510V170H1520V180H1530V190H1540V200H1550H1560V210H1570V220H1580H1590V230H1600V390H0Z"/><path fill="#fff" d="M0 250H10V240H20V230H30H40V220H50V210H60V200H70H80V190H90V180H100V170H110H120V160H130V150H140V160H150H160V170H170V180H180H190V190H200V200H210H220V210H230V220H240V210H250V200H260V190H270V180H280H290V170H300V160H310V150H320V140H330H340V130H350V120H360V110H370V100H380H390V90H400V80H410V90H420V100H430V110H440V120H450V130H460V140H470H480V150H490V160H500V170H510V180H520V190H530V180H540H550H560V170H570V160H580H590H600V150H610V140H620H630V150H640H650V160H660V170H670H680V180H690V190H700H710V200H720V210H730H740V220H750V230H760V240H770V230H780V220H790V210H800V200H810V190H820H830V180H840V170H850V160H860V150H870V140H880H890V130H900V120H910V110H920V100H930H940H950V110H960V120H970V130H980H990V140H1000V150H1010V160H1020H1030V170H1040V180H1050V170H1060V160H1070V150H1080V140H1090V130H1100V120H1110V110H1120V100H1130V90H1140V80H1150V70H1160V60H1170V50H1180V40H1190V30H1200V20H1210V30H1220V40H1230V50H1240V60H1250V70H1260V80H1270V90H1280V100H1290V110H1300V120H1310V130H1320V140H1330V150H1340V160H1350V170H1360V160H1370H1380V150H1390H1400V140H1410H1420V130H1430H1440V120H1450V130H1460V140H1470H1480V150H1490V160H1500H1510V170H1520V180H1530V190H1540V200H1550H1560V210H1570V220H1580H1590V230H1600V230H1590V220H1580H1570V210H1560V200H1550H1540V190H1530V200H1520V210H1510V180H1500V200H1490V190H1480V170H1470V200H1460V170H1450H1440V190H1430V170H1420V190H1410H1400V170H1390V200H1380V190H1370V180H1360V210H1350V190H1340V180H1330V200H1320V170H1310V180H1300H1290V150H1280V170H1270V160H1260V140H1250V160H1240V140H1230V130H1220V150H1210V120H1200V140H1190V150H1180V130H1170V160H1160V150H1150H1140V180H1130V160H1120V170H1110V190H1100V170H1090V190H1080V200H1070V180H1060V210H1050V200H1040V190H1030V210H1020V190H1010V180H1000V200H990V170H980V180H970H960V150H950V170H940H930V160H920V180H910V170H900H890V200H880V170H870V190H860V200H850V180H840V210H830V190H820H810V200H800V210H790V220H780V230H770V240H760V230H750V220H740V210H730H720V200H710V190H700H690V200H680V190H670V210H660V180H650V190H640V200H630V170H620V190H610H600V180H590V210H580V190H570H560V220H550V190H540V200H530V190H520H510V210H500V190H490V180H480V200H470V180H460V170H450V190H440V160H430V170H420H410V140H400V170H390H380V160H370V180H360V170H350H340V200H330V170H320V190H310V200H300V180H290V210H280V200H270V190H260V200H250V210H240V220H230V210H220V200H210H200V190H190H180V210H170V200H160V180H150V210H140V180H130V190H120V210H110V190H100V200H90V190H80V200H70H60V210H50V220H40V230H30H20V240H10V250H0Z"/><path fill="#f5faff" d="M0 330H10H20H30H40V320H50H60H70H80H90H100H110H120V310H130H140H150H160H170H180H190V300H200H210H220H230H240H250V310H260H270H280H290V320H300H310H320H330H340V330H350H360H370H380H390V340H400H410H420H430H440H450H460H470H480H490H500H510V330H520H530H540H550H560H570H580H590V320H600H610H620H630H640H650H660H670V310H680H690H700H710H720H730H740V320H750H760H770H780H790H800V330H810H820H830H840H850H860H870V340H880H890H900H910H920H930V350H940H950H960H970H980H990V340H1000H1010H1020H1030H1040H1050V330H1060H1070H1080H1090H1100V320H1110H1120H1130H1140H1150H1160V310H1170H1180H1190H1200H1210H1220V300H1230H1240H1250H1260H1270H1280V310H1290H1300H1310H1320H1330V320H1340H1350H1360H1370H1380H1390H1400V330H1410H1420H1430H1440H1450V340H1460V330H1470H1480H1490H1500H1510V320H1520H1530H1540H1550H1560H1570H1580V310H1590H1600V400H0Z"/></svg>
+</header>
+
+<main>
+  <div class="in film" id="trailer">
+    <a href="trailer.mp4" aria-label="Play the Nut Case demo launch trailer, 50 seconds">
+      <img src="img/trailer.jpg" width="1672" height="941" alt="">
+      <span class="play"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0L10 6L0 12Z" fill="#3a0a4a"/></svg></span>
+    </a>
+  </div>
+
+  <section class="game">
+    <div class="in">
+      <div class="words">
+        <h2><img src="img/nutcase.png" width="880" height="377" alt="Nut Case"></h2>
+        <div>
+          <p class="lead">One squirrel. One very big nut. Zero chill.</p>
+          <p>Somebody stole the whole village's winter nuts. You are Chip, and you have one nut left: a very big one. Roll it, jump it, float on it, and win back everything Big Reggie took.</p>
+          <p>The demo is one big open valley with 38 quests, 8 races, three bosses and 284 Silver Nuts to find.</p>
+        </div>
+      </div>
+      <div class="shots">
+        <figure><img src="img/shot1.jpg" width="1280" height="720" loading="lazy" alt="Chip the squirrel stands on top of a giant nut in front of a mushroom house"></figure>
+        <figure><img src="img/shot2.jpg" width="1280" height="720" loading="lazy" alt="Big Reggie, a huge grey squirrel with a red bandana, sits on his wooden throne"></figure>
+        <figure><img src="img/shot3.jpg" width="1280" height="720" loading="lazy" alt="The village at night, with lit mushroom houses by the lake"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="get" id="launcher">
+    <svg class="edge" viewBox="0 0 1600 90" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true"><path fill="#3a0a4a" d="M0 60H10H20H30H40V50H50H60H70H80H90V40H100H110H120H130H140H150H160V30H170H180H190H200H210V40H220H230H240H250H260H270H280V50H290H300H310H320H330V60H340H350H360H370H380H390H400V70H410H420H430H440H450H460H470V60H480H490H500H510H520H530H540H550H560V50H570H580H590H600H610H620H630H640H650V40H660H670H680H690H700H710H720H730V50H740H750H760H770H780V60H790H800H810H820H830H840H850V70H860H870H880H890H900V80H910V70H920H930H940H950H960V60H970H980H990H1000H1010H1020V50H1030H1040H1050H1060H1070V40H1080H1090H1100H1110H1120H1130V30H1140H1150H1160H1170H1180V20H1190V30H1200H1210H1220H1230H1240V40H1250H1260H1270H1280H1290H1300V50H1310H1320H1330H1340H1350V60H1360H1370H1380H1390H1400H1410H1420H1430H1440H1450H1460H1470V50H1480H1490H1500H1510H1520H1530H1540V40H1550H1560H1570H1580H1590H1600V90H0Z"/></svg>
+    <div class="in">
+      <div>
+        <h2>All your games in one place</h2>
+        <p>Alpine Launcher is the home of Nut Case. It also finds your Steam, Epic Games, EA and Xbox games, so you can start them all from one window.</p>
+        <a class="btn" href="AlpineLauncher.exe" download>Download Alpine Launcher</a>
+        <p class="small">Free, for Windows 10 and 11. Nut Case is a 1.5 GB download and needs about 3 GB free while it installs.</p>
+        <p class="small">Windows may say it doesn't know this app yet, because we are new. Choose "More info", then "Run anyway".</p>
+      </div>
+      <img class="shot" src="img/launcher.jpg" width="1240" height="780" loading="lazy" alt="The Nut Case page in Alpine Launcher, with install and trailer buttons and the update log">
+    </div>
+  </section>
+</main>
+
+<footer><div class="in"><p>Alpine Studios, <span id="y">2026</span></p><p class="small">Steam, Epic Games, EA and Xbox belong to their owners. We are not connected with them.</p></div></footer>
+
+<script>
+// the play button works as a plain link too; with scripts the trailer plays right here
+document.querySelector('#trailer a').addEventListener('click', e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  const v = Object.assign(document.createElement('video'), {src: 'trailer.mp4', controls: true, autoplay: true, playsInline: true, poster: 'img/trailer.jpg'});
+  e.currentTarget.replaceWith(v); v.focus();
+});
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
