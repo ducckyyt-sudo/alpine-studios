@@ -1,0 +1,86 @@
+{
+  "games": [
+    {
+      "id": "nut-case",
+      "title": "Nut Case",
+      "version": "0.5",
+      "exe": "Nut Case.exe",
+      "tagline": "One squirrel. One very big nut. Zero chill.",
+      "cover": "cover.jpg",
+      "square": "square.jpg",
+      "hero": "hero.jpg",
+      "logo": "logo.png",
+      "trailer": "https://ducckyyt-sudo.github.io/alpine-studios/trailer.mp4",
+      "about": [
+        "Somebody stole the whole village's winter nuts, and winter is coming.",
+        "You are Chip, a small squirrel with a very big nut. Roll it, jump it, float on it, and use it to win back everything Big Reggie and his gang took from Clover Village.",
+        "Explore one big open valley with a forest, a lake, waterfalls, ruins and Reggie's stump. There are 38 quests, 284 Silver Nuts to find, 8 races and three boss fights.",
+        "This is a demo of World 1. Something is glowing behind Reggie's stump..."
+      ],
+      "log": [
+        {
+          "version": "0.5",
+          "title": "The Big Reggie update",
+          "items": [
+            "Big Reggie now waits on his throne, jumps down when you arrive, and is bigger and harder to beat.",
+            "New ending: beat Reggie and the gold nut opens a cave behind his stump.",
+            "Two new mini-bosses: Big Bramble in the forest and King Ironcap in the ruins.",
+            "Dress up! Spend Silver Nuts on hats, scarves, nut skins and tail colors at the mirror by the store.",
+            "Day turns to night, and sometimes it rains.",
+            "Villagers go for walks, and the winter store fills up as you help.",
+            "Photo mode: press P, fly the camera and take a picture.",
+            "Bronze, silver and gold times for every race.",
+            "Tips that help new players.",
+            "The game picks good graphics settings for your PC the first time you start it."
+          ]
+        }
+      ],
+      "controls": [
+        [
+          "WASD and mouse",
+          "Roll and look around"
+        ],
+        [
+          "Space (hold)",
+          "Jump (higher)"
+        ],
+        [
+          "Left Shift",
+          "Go faster"
+        ],
+        [
+          "Left mouse button",
+          "Spit nuts"
+        ],
+        [
+          "E",
+          "Talk, shop, dress up"
+        ],
+        [
+          "C",
+          "Dive"
+        ],
+        [
+          "M",
+          "Map"
+        ],
+        [
+          "Tab",
+          "Abilities"
+        ],
+        [
+          "P",
+          "Photo mode"
+        ],
+        [
+          "Gamepad",
+          "Works too"
+        ]
+      ],
+      "installed": 1540506652,
+      "size": 1483382344,
+      "sha256": "BD5C7A0DD70781ACBB7797E2CEC2C695892D4C791B6A6E71D4F0951DAA45EB6C",
+      "url": "https://github.com/ducckyyt-sudo/alpine-studios/releases/download/v0.5/nut-case-0.5.zip"
+    }
+  ]
+}
