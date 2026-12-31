@@ -3,7 +3,7 @@
     {
       "id": "nut-case",
       "title": "Nut Case",
-      "version": "0.5",
+      "version": "1.0",
       "exe": "Nut Case.exe",
       "tagline": "One squirrel. One very big nut. Zero chill.",
       "cover": "cover.jpg",
@@ -12,12 +12,37 @@
       "logo": "logo.png",
       "trailer": "https://ducckyyt-sudo.github.io/alpine-studios/trailer.mp4",
       "about": [
-        "Somebody stole the whole village's winter nuts, and winter is coming.",
-        "You are Chip, a small squirrel with a very big nut. Roll it, jump it, float on it, and use it to win back everything Big Reggie and his gang took from Clover Village.",
-        "Explore one big open valley with a forest, a lake, waterfalls, ruins and Reggie's stump. There are 38 quests, 284 Silver Nuts to find, 8 races and three boss fights.",
-        "This is a demo of World 1. Something is glowing behind Reggie's stump..."
+        "Big Reggie and his gang, the Rustnuts, stole the Gold Nut that keeps the village and the forest alive, and took all of Chip's nuts but one.",
+        "You are Chip, a small squirrel with one very big nut. Roll it, jump it, float on it, and use it to win back the Gold Nut.",
+        "Explore The Old Woods: three villages, a lake, waterfalls, ruins and Reggie's walled land. There are 18 main quests, 6 side quests, 2 secret quests, 238 Silver Nuts to find, 8 races, two mini-bosses and Big Reggie.",
+        "This is a demo of World 1. Something is waiting in the dark of the Crystal Caves..."
       ],
       "log": [
+        {
+          "version": "1.0",
+          "title": "The Old Woods",
+          "items": [
+            "A whole new story: Reggie steals the Gold Nut, and Chip starts on foot until he gets his nut back.",
+            "18 main quests, 6 side quests and 2 secret quests across three villages and Reggie's walled land.",
+            "All screens are new, and everybody speaks with their own voice.",
+            "Chip has new animations for walking and jumping on foot.",
+            "Hearts grow back after a short rest, and Nibbles' store has new items like Golden Hearts and the Nut Map.",
+            "New cast and real 3D rain.",
+            "Race rings only show up once a race starts, and villagers no longer walk through walls.",
+            "Look into the Crystal Caves at the end... if you dare."
+          ]
+        },
+        {
+          "version": "0.6",
+          "title": "The new Chip",
+          "items": [
+            "Chip has a completely new look, made to match the game's cover picture.",
+            "He rolls, charges, jumps and falls with new animations.",
+            "The opening cutscene and the main menu are played by the new Chip.",
+            "Hats, scarves and tail colors fit him, and the ability pictures show him too.",
+            "Big Reggie's roars and grunts are back: they were missing in v0.5."
+          ]
+        },
         {
           "version": "0.5",
           "title": "The Big Reggie update",
@@ -77,10 +102,10 @@
           "Works too"
         ]
       ],
-      "installed": 1540506652,
-      "size": 1483382344,
-      "sha256": "BD5C7A0DD70781ACBB7797E2CEC2C695892D4C791B6A6E71D4F0951DAA45EB6C",
-      "url": "https://github.com/ducckyyt-sudo/alpine-studios/releases/download/v0.5/nut-case-0.5.zip"
+      "installed": 1804279347,
+      "size": 1652616516,
+      "sha256": "396B7FED2DC8A5887F1B5A1FE6DF9897D1AC04D95094D226B4B6266CDFFEC34A",
+      "url": "https://github.com/ducckyyt-sudo/alpine-studios/releases/download/v1.0/nut-case-1.0.zip"
     }
   ]
 }

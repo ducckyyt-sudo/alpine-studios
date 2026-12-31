@@ -41,7 +41,7 @@ p{margin:0 0 16px;max-width:60ch}
 /* the trailer stands on the snow line */
 .film{position:relative;z-index:2;width:min(980px,100% - 48px);margin:min(-60px,-17vw) auto 0;aspect-ratio:16/9;background:#000;border-radius:22px;overflow:hidden;box-shadow:0 0 0 8px var(--plum)}
 .film a{display:block;height:100%}
-.film img,.film video{width:100%;height:100%;object-fit:cover}
+.film img,.film video,.film iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
 .play{position:absolute;left:50%;top:48%;width:clamp(72px,11vw,124px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:#fff;border:clamp(6px,.8vw,9px) solid var(--plum);display:grid;place-items:center;transition:scale .15s}
 .play svg{width:42%;margin-left:9%}
 .film a:hover .play{scale:1.08}
@@ -93,10 +93,7 @@ footer a{color:#fff}
 
 <main>
   <div class="in film" id="trailer">
-    <a href="trailer.mp4" aria-label="Play the Nut Case demo launch trailer, 50 seconds">
-      <img src="img/trailer.jpg" width="1672" height="941" alt="">
-      <span class="play"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0L10 6L0 12Z" fill="#3a0a4a"/></svg></span>
-    </a>
+    <iframe src="https://www.youtube-nocookie.com/embed/_QPghy4z1yw?rel=0" title="Nut Case trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
 
   <section class="game">
@@ -105,8 +102,8 @@ footer a{color:#fff}
         <h2><img src="img/nutcase.png" width="880" height="377" alt="Nut Case"></h2>
         <div>
           <p class="lead">One squirrel. One very big nut. Zero chill.</p>
-          <p>Somebody stole the whole village's winter nuts. You are Chip, and you have one nut left: a very big one. Roll it, jump it, float on it, and win back everything Big Reggie took.</p>
-          <p>The demo is one big open valley with 38 quests, 8 races, three bosses and 284 Silver Nuts to find.</p>
+          <p>Big Reggie stole the Gold Nut that keeps the village and the forest alive. You are Chip, and you have one nut left: a very big one. Roll it, jump it, float on it, and win the Gold Nut back.</p>
+          <p>The demo is The Old Woods: three villages, 26 quests, 8 races, three bosses and 238 Silver Nuts to find.</p>
         </div>
       </div>
       <div class="shots">
@@ -124,7 +121,7 @@ footer a{color:#fff}
         <h2>All your games in one place</h2>
         <p>Alpine Launcher is the home of Nut Case. It also finds your Steam, Epic Games, EA and Xbox games, so you can start them all from one window.</p>
         <a class="btn" href="AlpineLauncher.zip" download>Download Alpine Launcher</a>
-        <p class="small">Free, for Windows 10 and 11. Nut Case is a 1.5 GB download and needs about 3 GB free while it installs.</p>
+        <p class="small">Free, for Windows 10 and 11. Nut Case is a 1.6 GB download and needs about 3 GB free while it installs.</p>
         <p class="small">The download is a zip file. Right-click it, choose "Extract all", then open AlpineLauncher.</p> it doesn't know this app yet, because we are new. Choose "More info", then "Run anyway".</p>
       </div>
       <img class="shot" src="img/launcher.jpg" width="1240" height="780" loading="lazy" alt="The Nut Case page in Alpine Launcher, with install and trailer buttons and the update log">
@@ -135,13 +132,6 @@ footer a{color:#fff}
 <footer><div class="in"><p>Alpine Studios, <span id="y">2026</span></p><p class="small">Steam, Epic Games, EA and Xbox belong to their owners. We are not connected with them.</p></div></footer>
 
 <script>
-// the play button works as a plain link too; with scripts the trailer plays right here
-document.querySelector('#trailer a').addEventListener('click', e => {
-  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-  e.preventDefault();
-  const v = Object.assign(document.createElement('video'), {src: 'trailer.mp4', controls: true, autoplay: true, playsInline: true, poster: 'img/trailer.jpg'});
-  e.currentTarget.replaceWith(v); v.focus();
-});
 document.getElementById('y').textContent = new Date().getFullYear();
 </script>
 </body>
